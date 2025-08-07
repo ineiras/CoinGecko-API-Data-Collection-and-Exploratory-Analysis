@@ -1,5 +1,7 @@
 #  🧪 Crypto Exploration — Practice Project with API and Data Analysis
 
+***Insights and conclusions are based on the results already shown in the notebook.  If the script has already been run, the values may change and be updated to reflect the data of the current month.***
+
 This project is not intended for academic or commercial purposes but was developed with the goal of **practicing how to interact with an external API**, extracting relevant data, and performing a **basic descriptive and exploratory analysis**.
 
 The main idea is to **get familiar with the entire process**: from data collection to analysis, following a clear and organized project structure.
