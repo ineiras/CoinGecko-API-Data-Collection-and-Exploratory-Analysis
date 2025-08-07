@@ -1,71 +1,57 @@
-# 🧪 Cripto Exploración — Proyecto de Práctica con API y Análisis de Datos
+# 🧪 Crypto Exploration — Practice Project with API and Data Analysis
 
-Este proyecto no tiene fines académicos ni comerciales, sino que fue desarrollado con el objetivo de **practicar cómo interactuar con una API externa**, extraer datos relevantes y realizar un **análisis exploratorio básico**.
+This project is not intended for academic or commercial purposes but was developed with the goal of **practicing how to interact with an external API**, extracting relevant data, and performing a **basic descriptive and exploratory analysis**.
 
-La idea principal es poder **familiarizarse con el proceso completo**: desde la recopilación de datos hasta su análisis, pasando por una estructura de proyecto organizada y clara.
-
----
-
-## 🎯 Objetivo
-
-- Practicar la conexión y uso de una API externa.
-- Obtener datos en formato `.csv`.
-- Realizar un análisis descriptivo y exploratorio sencillo.
-- Visualizar la composición y distribución básica de los datos sin entrar demasiado en profundidad.
-
-Este proyecto busca responder preguntas simples del tipo:  
-> “¿Qué hay en los datos?”, “¿Cómo están distribuidos?”, “¿Qué relaciones básicas se pueden observar?”
+The main idea is to **get familiar with the entire process**: from data collection to analysis, following a clear and organized project structure.
 
 ---
 
-## 📁 Estructura del Proyecto
+## 🎯 Objective
 
-El proyecto está organizado de la siguiente forma:
+- Practice connecting to and using an external API.  
+- Obtain data and convert it into `.csv` format.  
+- Perform a descriptive and exploratory analysis of the data.  
+- Visualize the basic composition and distribution of the obtained data.
 
-```
+---
+
+## 📁 Project Structure
+
+The project is organized as follows:
+
 ├── data/
-│   ├── figures/       # Gráficos generados desde el notebook
-│   └── raw_data/      # Archivos CSV descargados desde la API
+│ ├── figures/ # Graphs generated from the notebook
+│ └── raw_data/ # CSV files downloaded from the API
 │
-├── env/               # Entorno virtual del proyecto (opcional para aislamiento)
+├── env/ # Virtual environment for the project (optional for isolation)
 │
 ├── notebooks/
-│   └── análisis.ipynb # Notebook principal con el análisis exploratorio
+│ └── EDA.ipynb # Main notebook with exploratory data analysis
 │
 ├── scripts/
-│   └── fetch_data.py  # Script utilizado para obtener los datos desde la API
+│ └── api_connection.py # Script used to fetch data from the API
 │
-├── requirements.txt   # Dependencias necesarias para ejecutar el proyecto
-```
+├── requirements.txt # Dependencies needed to run the project
 
 ---
 
-## ⚙️ Requisitos
+## ⚙️ Requirements.txt
 
-Para instalar los paquetes necesarios, puedes usar el siguiente comando:
+To install the required packages, you can run the following command:
 
 ```bash
 pip install -r requirements.txt
-```
 
 ---
 
-## 🚀 Cómo usar
-
-1. Ejecuta el script en `scripts/fetch_data.py` para obtener los datos desde la API.
-2. Revisa los CSV generados en `data/raw_data/`.
-3. Abre el notebook en `notebooks/` para explorar los datos y visualizar los resultados.
-4. Los gráficos generados se guardan automáticamente en `data/figures/`.
-
----
-
-## 📌 Notas
-
-- El análisis es superficial y tiene como único propósito **entender mejor la estructura básica de los datos**.
-- Este proyecto es ideal como punto de partida para análisis más avanzados o para experimentar con técnicas de visualización.
+## 🚀 How to Use
+Run the script in scripts/api_connection.py to fetch data from the API.
+Check the generated CSV files in data/raw_data/.
+Open the notebook in notebooks/ to explore the data and visualize results.
+The generated graphs will be automatically saved in data/figures/.
 
 ---
 
-## 🧑‍💻 Autor
-
-Este proyecto fue realizado con fines de práctica personal y aprendizaje.
+## 📌 Notes
+The analysis is superficial and aims only to better understand the basic structure of the data.
+This project is ideal as a starting point for more advanced analyses or for experimenting with visualization techniques.
