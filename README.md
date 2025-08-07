@@ -1,4 +1,4 @@
-# 🧪 Crypto Exploration — Practice Project with API and Data Analysis
+#  🧪 Crypto Exploration — Practice Project with API and Data Analysis
 
 This project is not intended for academic or commercial purposes but was developed with the goal of **practicing how to interact with an external API**, extracting relevant data, and performing a **basic descriptive and exploratory analysis**.
 
@@ -18,7 +18,7 @@ The main idea is to **get familiar with the entire process**: from data collecti
 ## 📁 Project Structure
 
 The project is organized as follows:
-
+```
 ├── data/
 │ ├── figures/ # Graphs generated from the notebook
 │ └── raw_data/ # CSV files downloaded from the API
@@ -32,6 +32,7 @@ The project is organized as follows:
 │ └── api_connection.py # Script used to fetch data from the API
 │
 ├── requirements.txt # Dependencies needed to run the project
+```
 
 ---
 
@@ -39,19 +40,22 @@ The project is organized as follows:
 
 To install the required packages, you can run the following command:
 
-```bash
+```
 pip install -r requirements.txt
+```
 
 ---
 
 ## 🚀 How to Use
-Run the script in scripts/api_connection.py to fetch data from the API.
-Check the generated CSV files in data/raw_data/.
+Run the script in ```scripts/api_connection.py```to fetch data from the API.
+Check the generated CSV files in ```data/raw_data/```.
 Open the notebook in notebooks/ to explore the data and visualize results.
-The generated graphs will be automatically saved in data/figures/.
+The generated graphs will be automatically saved in ```data/figures/```.
 
 ---
 
 ## 📌 Notes
 The analysis is superficial and aims only to better understand the basic structure of the data.
 This project is ideal as a starting point for more advanced analyses or for experimenting with visualization techniques.
+
+
